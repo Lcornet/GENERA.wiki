@@ -9,8 +9,9 @@ Mycology and Aerobiology
 luc.cornet@sciensano.be  
 
 
-# How to connect on nic5
-https://github.com/Lcornet/GENERA/wiki/Connection-to-nic5
+## Table of contents
+1. [How to connect on HPC]()
+
 
 
 
