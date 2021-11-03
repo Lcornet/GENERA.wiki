@@ -10,7 +10,7 @@ luc.cornet@sciensano.be
 
 
 ## Table of contents
-1. [How to connect on HPC]()
+1. [How to connect on HPC](https://github.com/Lcornet/GENERA/wiki/Connection-to-nic5/_edit)
 
 
 
