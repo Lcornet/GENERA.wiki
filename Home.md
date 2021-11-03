@@ -9,4 +9,3 @@ Mycology and Aerobiology
 luc.cornet@sciensano.be  
 
 
-![plot](./Users/luc/Documents/Atom/GENERA/BCCM-logo.png)
