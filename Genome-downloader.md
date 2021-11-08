@@ -1,5 +1,7 @@
 # Genome-downloader  
 
+![GE-DW](https://github.com/Lcornet/GENERA/blob/main/images/Genome-downloader.png)
+
 ## 1. Goal  
 This tool download genomes from NCBI website, from Refseq and Genbank by default (Genbank can be deactivated).  
 
