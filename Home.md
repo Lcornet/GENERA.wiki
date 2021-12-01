@@ -10,12 +10,13 @@ Mycology and Aerobiology
 # Contact
 Please use one the issues sections to contact me about the GENERA tools:
 
-1. [Bug or Crash report]()
-2. [Features]()
-3. [Questions]()
+1. [Bug or Crash report](https://github.com/Lcornet/GENERA/issues/new/choose)
+    One of the GENERA tools don't work or have a bug.  
+2. [Features](https://github.com/Lcornet/GENERA/issues/new/choose)
+    I would like an update of a GENERA tool (including new programs) or I have an idea for a new GENERA tool.
+3. [Questions](https://github.com/Lcornet/GENERA/issues/new/choose)
+    Something is unclear and I would like more informations
  
-
-
 
 ![BCCM](https://github.com/Lcornet/GENERA/blob/main/images/GENERA-logo.png)
 
