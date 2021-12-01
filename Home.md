@@ -6,7 +6,14 @@ If you have any questions or experience any trouble, please contact me:
 
 Luc Cornet  
 Mycology and Aerobiology  
-luc.cornet@sciensano.be  
+
+# Contact
+Please use one the issues sections to contact me about the GENERA tools:
+
+1. [Bug or Crash report]()
+2. [Features]()
+3. [Questions]()
+ 
 
 
 
