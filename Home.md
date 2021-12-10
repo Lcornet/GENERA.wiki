@@ -2,7 +2,7 @@
 Welcome to the wiki of the BCCM GEN-ERA tools.  
 This wiki will guide you on how to use tools developed during the project.
 
-If you have any questions or experience any trouble, please contact me:  
+If you have any questions or found a bug/crash, please contact me:  
 
 Luc Cornet  
 Mycology and Aerobiology  
