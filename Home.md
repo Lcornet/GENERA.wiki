@@ -11,7 +11,7 @@ Mycology and Aerobiology
 
 The video of the training is online:  
 
-[![training](https://github.com/Lcornet/GENERA/blob/main/images/Genome-downloader.png)](https://www.youtube.com/watch?v=bfqSl9Mi8eA). 
+[![training](https://github.com/Lcornet/GENERA/blob/main/images/training.png)](https://www.youtube.com/watch?v=bfqSl9Mi8eA). 
 
 # Contact
 Please use one the issues sections to contact me about the GENERA tools:
