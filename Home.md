@@ -11,6 +11,7 @@ Mycology and Aerobiology
 
 The video of the training is online:  
 https://www.youtube.com/watch?v=bfqSl9Mi8eA. 
+(Timestamps are available in the description).    
 
 [![training](https://github.com/Lcornet/GENERA/blob/main/images/training.png)](https://www.youtube.com/watch?v=bfqSl9Mi8eA). 
 
