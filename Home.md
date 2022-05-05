@@ -11,7 +11,7 @@ Mycology and Aerobiology
 
 The video of the training is online:  
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=bfqSl9Mi8eA). 
+[![Ortho](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=bfqSl9Mi8eA). 
 
 # Contact
 Please use one the issues sections to contact me about the GENERA tools:
