@@ -10,6 +10,7 @@ Mycology and Aerobiology
 # Training
 
 The video of the training is online:  
+https://www.youtube.com/watch?v=bfqSl9Mi8eA. 
 
 [![training](https://github.com/Lcornet/GENERA/blob/main/images/training.png)](https://www.youtube.com/watch?v=bfqSl9Mi8eA). 
 
